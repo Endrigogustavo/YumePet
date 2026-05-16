@@ -1,0 +1,85 @@
+# ── Node / React Native ───────────────────────────────────────────────────────
+app/node_modules*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Expo / EAS ────────────────────────────────────────────────────────────────
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+*.orig.*
+.easignore
+
+# ── Python / Backend ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+.env/
+*.egg-info/
+*.egg
+*.whl
+site-packages/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.tox/
+*.mo
+*.pot
+
+# ── Build artefacts ───────────────────────────────────────────────────────────
+build/
+
+# ── Bancos de dados locais ────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Variáveis de ambiente (NUNCA commitar) ────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── TypeScript ────────────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── Testes ───────────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ── IDE & Editor ──────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+*.pem
+*.crt
+*.key
+secrets/
+credentials/
